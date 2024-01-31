@@ -4,6 +4,7 @@ Have a Dictu module you want to share? Feel free to add it!
 
 ### Web / Frameworks
 
+* [Web-Framework](https://github.com/dictu-lang/Web-Framework) - Webserver written in Dictu
 * [wanbli](https://github.com/briandowns/wanbli) - A simple annotation driven web framework.
 
 ### Database
