@@ -1,0 +1,15 @@
+Have a Dictu module you want to share? Feel free to add it!
+
+## Dictu Modules
+
+### Web / Frameworks
+
+* [wanbli](https://github.com/briandowns/wanbli) - A simple annotation driven web framework.
+
+### Database
+
+* [MapleDB](https://github.com/briandowns/mapledb) - Key/Value store that can be run from memory or persisted to disk.
+
+### Utilities
+
+* [slog](https://github.com/briandowns/slog) - Structured logging using JSON.
