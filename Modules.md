@@ -9,7 +9,9 @@ Have a Dictu module you want to share? Feel free to add it!
 ### Database
 
 * [MapleDB](https://github.com/briandowns/mapledb) - Key/Value store that can be run from memory or persisted to disk.
+* [Kahless](https://github.com/briandowns/kahless) - Annotation driven ORM.
 
 ### Utilities
 
 * [slog](https://github.com/briandowns/slog) - Structured logging using JSON.
+* [Colorize](https://github.com/briandowns/colorize) - Colorize your console text.
