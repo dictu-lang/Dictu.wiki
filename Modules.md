@@ -16,4 +16,4 @@ Have a Dictu module you want to share? Feel free to add it!
 
 * [slog](https://github.com/briandowns/slog) - Structured logging using JSON.
 * [Colorize](https://github.com/briandowns/colorize) - Colorize your console text.
-[retry](https://github.com/briandowns/dictu-retry) - Retry module with exponential backoff.
+* [retry](https://github.com/briandowns/dictu-retry) - Retry module with exponential backoff.
